@@ -4,10 +4,10 @@ if (!defined('BASE')) {
     define('BASE', '/hostelfair/');
 }
 
-$host = 'localhost';
-$dbname = 'hostelfair';
-$username = 'root';
-$password = '';
+$host = 'sql212.infinityfree.com';
+$dbname = 'if0_43705192_hostelfair';
+$username = 'if0_43705192';
+$password = 'TTTt190500';
 
 try {
     $pdo = new PDO(
