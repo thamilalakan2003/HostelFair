@@ -61,7 +61,7 @@ The formula is in `compute_score()` in `includes/functions.php` and can be chang
 ## Project structure
 
 ```
-hostelfair/
+HostelFair/
 ├── admin/        warden pages: dashboard, allocate, rooms, tickets, swaps, export
 ├── student/      student pages: dashboard, apply, tickets, swap
 ├── auth/         login, register, logout
@@ -69,9 +69,8 @@ hostelfair/
 ├── config/       database connection
 ├── database/     schema.sql
 ├── assets/       style.css, uploads/ (fault photos)
-├── docs/         proposal, SRS, diagrams, test report
 ├── index.php     redirects by role
-└── setup.php     one-time warden account creation (delete after use)
+└── README.md      
 ```
 
 ## Installation (XAMPP / WAMP)
